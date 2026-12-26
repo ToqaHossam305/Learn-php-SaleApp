@@ -1,7 +1,9 @@
 <?php
 
 if(!$_POST) {
-  echo "error 404";die;
+ //echo "error 405 method not allowed";die;
+ header('location:index.html');die;
+
 }
 
 
